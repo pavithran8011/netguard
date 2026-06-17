@@ -3,7 +3,7 @@
 NetGuard is a **Python-based CLI firewall** designed to enforce domain and category-level blocking across a system or an entire LAN.
 
 It combines **/etc/hosts manipulation, dnsmasq DNS filtering, and iptables enforcement** to deliver a layered, practical firewall solution for real-world environments like college networks, offices, and home labs.
-
+nn
 ---
 
 ## 🚀 Key Capabilities
