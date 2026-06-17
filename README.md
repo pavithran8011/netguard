@@ -37,20 +37,6 @@ NetGuard operates across **three enforcement layers**:
 * Uses `iptables`
 * Drops packets to resolved IPs
 * Ensures stricter blocking at gateway level
-
----
-
-## ⚙️ Installation
-
-```bash
-git clone https://github.com/inba-web/netguard.git
-cd netguard
-chmod +x firewall.py
-
-# Optional: make it global CLI
-sudo ln -s $(pwd)/firewall.py /usr/local/bin/netguard
-```
-
 ---
 
 ## ▶️ Usage
@@ -203,12 +189,6 @@ Tracks:
 
 ---
 
-## 👨‍💻 Author
-
-**Inbavarunan**
-Cybersecurity Professional & Full-Stack Developer
-
----
 
 ## ⭐ Project Vision
 
